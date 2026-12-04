@@ -1,0 +1,32 @@
+# Visual Studio / IDE
+.vs/
+*.vsidx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Сборка
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Тесты и покрытие
+[Tt]est[Rr]esult*/
+*.trx
+coverage*.xml
+
+# Секреты и локальные настройки
+appsettings.*.local.json
+.env
+*.pfx
+
+# ОС
+Thumbs.db
+.DS_Store
